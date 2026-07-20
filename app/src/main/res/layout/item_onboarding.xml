@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp">
+
+    <ImageView
+        android:id="@+id/imageOnboarding"
+        android:layout_width="260dp"
+        android:layout_height="260dp"
+        android:scaleType="centerInside"
+        android:contentDescription="Onboarding illustration" />
+
+    <TextView
+        android:id="@+id/titleOnboarding"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="Find Your Perfect Ride"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#0B1220"
+        android:gravity="center" />
+
+    <TextView
+        android:id="@+id/descriptionOnboarding"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Browse a wide range of premium vehicles for every journey."
+        android:textSize="16sp"
+        android:textColor="#666666"
+        android:gravity="center" />
+
+</LinearLayout>
