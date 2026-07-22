@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?><resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme (NoActionBar for custom toolbars) -->
+    <style name="Theme.CarRental" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent_blue</item>
+        <item name="android:windowBackground">@color/navy_blue</item>
+        <item name="colorSurface">@color/card_dark</item>
+        <item name="android:statusBarColor">@color/navy_blue</item>
+    </style>
+
+    <!-- The Dark version referenced in your Manifest -->
+    <style name="Theme.CarRental.Dark" parent="Theme.CarRental" />
+
+    <!-- Fallback theme for Material3 components if used -->
+    <style name="Theme.Car_r" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent_blue</item>
+        <item name="android:statusBarColor">@color/navy_blue</item>
+    </style>
+
+</resources>
+

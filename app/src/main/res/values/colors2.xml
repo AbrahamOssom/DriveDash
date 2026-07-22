@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Branding Colors -->
+    <color name="navy_blue">#0B121E</color>
+    <color name="primary_blue">#002B7F</color>
+    <color name="accent_blue">#1B6AF5</color>
+    <color name="white_f5">#F5F5F5</color>
+    <color name="grey_text_sub">#6B7280</color>
+    <color name="input_border">#E5E7EB</color>
+    <color name="text_hint">#9CA3AF</color>
+    <color name="card_dark">#152033</color>
+    <color name="bg_dark">#0B121E</color>
+
+    <!-- UI Standard Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="error_red">#FF4B4B</color>
+
+    <!-- Compatibility/System Colors -->
+    <color name="purple_700">#3700B3</color>
+    <color name="dark_background">#0B121E</color>
+    <color name="dark_surface">#152033</color>
+    <color name="dark_text">#FFFFFF</color>
+</resources>
